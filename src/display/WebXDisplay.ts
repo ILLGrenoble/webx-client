@@ -354,6 +354,7 @@ export class WebXDisplay {
       const renderer = this._renderer as THREE.WebGLRenderer;
       return new Promise<Blob>((resolve, reject) => {
         try {
+          this._sceneDirty = true;
           this.render();
           renderer.domElement.toBlob((blob: Blob) => {
             resolve(blob);
