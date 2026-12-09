@@ -1,3 +1,7 @@
+1.14.2 09/12/2026
+=================
+ * Fix bug on screenshots not being correctly rendered.
+
 1.14.1 20/02/2026
 =================
  * Add canChangeKeyboardLayout to WebXClient
