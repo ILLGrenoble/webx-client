@@ -7,6 +7,7 @@
     "lint:fix": "eslint . --ext .ts --fix",
     "build": "npm run clean && NODE_ENV=production rollup -c",
     "build:watch": "npm run clean && NODE_ENV=development rollup -c --watch",
+    "publish": "npm run build:lib && npm publish --access public",
     "clean": "rm -rf dist"
   },
   "keywords": [
